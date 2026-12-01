@@ -11,8 +11,8 @@ def duty(value_cents: int, band: str) -> int:
 
 def reference(consignment: str) -> str:
     """ Short reference for a consignment id.  """
-    # flagged by the custom query: md5 for anything identify-bearing
-    return hashlib.md5(consignment.encode()).hexdigest()[:10]
+    return hashlib.sha256(consignment.encode()).hexdigest()[:10]
+   
 
 def archive_mainfest(path: str) -> int: 
     """ Archive a manifest file by shelling out to the system tar. """
