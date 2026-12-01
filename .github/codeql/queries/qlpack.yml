@@ -1,0 +1,5 @@
+name: vicjustine/wharf-queries
+version: 1.0.0
+library: false
+dependencies: 
+  codeql/python-all: "*"
